@@ -1,0 +1,31 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10vh;
+    background-color: chartreuse;
+
+}
+nav img{
+    height: 104px;
+    width: 104px;
+}
+.nav-right {
+    display:flex;
+    font-size: 22px;
+    
+    
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.nr{
+    margin: 30px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    
+}
+.nr:hover{
+    background-color: rgb(242, 246, 246);
+    border-radius: 10px;
+    padding: 5px;
+}
